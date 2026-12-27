@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.earshot.app</string>
+<key>CFBundleName</key><string>Earshot</string>
+<key>CFBundleExecutable</key><string>Earshot</string>
+<key>CFBundleIconFile</key><string>AppIcon</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>LSApplicationCategoryType</key><string>public.app-category.productivity</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Earshot turns what you say into text on this Mac, so Claude can follow the conversation.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Earshot turns what other people on your call say into text on this Mac, so Claude can help you answer.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>Earshot turns speech into text on this Mac.</string>
+</dict></plist>
